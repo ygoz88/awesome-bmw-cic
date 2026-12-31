@@ -1,0 +1,16 @@
+name: Suggest or fix a project
+description: Something is missing, wrong or gone
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the project
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should we add or change?
+      description: What it does, which cars it ran in, and whether the project is yours.
+    validations:
+      required: true

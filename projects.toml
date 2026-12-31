@@ -1,0 +1,286 @@
+# The list: one project per purpose. Edit this file, not README.md. See CONTRIBUTING.md for the fields.
+
+[[project]]
+purpose = "App platform (CFW)"
+repo = "josemalm32/cic-plugin-framework"
+section = "start"
+tested = "partial"
+description = "Adds an app manager to the CIC's Settings menu and gives apps their own menu entries."
+note = "Install this first when an app says it needs CFW. The newest pre-releases have only been tested on a computer. 0.12.0 had one short test in a parked E90."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "Turn on the needed coding"
+repo = "Wozzify/EWESB-Coder-Cic"
+section = "start"
+tested = "unknown"
+description = "USB stick that turns on REMOTE_HMI, SVS and four other settings from the CIC's own screen."
+note = "Writes coding to the CIC."
+licence = "Noncommercial"
+
+[[project]]
+purpose = "Check your CIC's version"
+repo = "snusbandit/cic-info-win"
+section = "start"
+tested = "unknown"
+description = "Read-only Windows tool that shows the CIC's software version and whether it is ready for CarPlay."
+note = "Needs an OBDLink EX cable."
+
+[[project]]
+purpose = "Tyre pressures"
+repo = "mr-perfekt/bmw-cic-tpms"
+section = "data"
+tested = "car"
+description = "Real tyre pressures and temperatures on E-series cars that have pressure sensors (RDC)."
+note = "Ran in an E63 and an E84. Only for the two HmiMain builds it names."
+
+[[project]]
+purpose = "Live engine data"
+repo = "josemalm32/cic-live-monitor"
+section = "data"
+tested = "partial"
+description = "Live engine data as lists, gauges and charts, with 85 built-in engine profiles. Read-only."
+note = "Needs CFW. The newest pre-releases have only been tested on a computer. 0.9.1 had one short test in a parked E90."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "Sport data in the split screen"
+repo = "wangshihao0726-lang/bmw-cic-sport-data"
+section = "data"
+tested = "car"
+description = "Coolant, oil, RPM, voltage and fuel, full page or in the split screen. The standard release is read-only."
+note = "The README lists tested cars and builds."
+licence = "MITNC-NC-1.0 (noncommercial)"
+
+[[project]]
+purpose = "Trips, filter and performance timer"
+repo = "BimmerDeck/BimmerDeck-CIC-HIGH"
+section = "data"
+tested = "car"
+description = "Gauges, trips, particulate filter, fault memory, and a timer for 0-100 km/h and the quarter mile."
+note = "1.9.1 was checked in a car, 1.13.0 is a trial. Uses CFW."
+licence = "Free, noncommercial"
+source = false
+
+[[project]]
+purpose = "Full-screen gauge clusters"
+repo = "Metalheadache/bmw-cic-better-sport-display"
+section = "data"
+tested = "unknown"
+description = "Six full-screen instrument clusters with live data, each with a turbo view that shows boost."
+note = "Needs CFW, which is in the download."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "Apple CarPlay"
+repo = "wdijahah/bmw-cic-mmi"
+section = "phone"
+tested = "car"
+description = "Native wired CarPlay for CIC HIGH, installed from a USB stick. Wireless with a supported RTL8821CU dongle."
+note = "The README lists which HmiMain builds ran in a car."
+licence = "GPL-3.0 + PolyForm Noncommercial parts"
+
+[[project]]
+purpose = "Android Auto"
+repo = "josemalm32/bmw-cic-androidauto"
+section = "phone"
+tested = "car"
+description = "Native wired Android Auto: 720p picture, car speakers, microphone and iDrive control."
+note = "The README lists confirmed builds and cars."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "Turn arrows in the head-up display"
+repo = "Pedro98XX/bmw-cic-hud-carplay"
+section = "phone"
+tested = "car"
+description = "Turn arrows, street and distance from Apple Maps, Google Maps and Waze on the factory head-up display."
+note = "Tested versions differ by car, so check the README's table. README in German and English."
+
+[[project]]
+purpose = "CarPlay setup guide"
+repo = "dommett/bmw-cic-carplay"
+section = "phone"
+tested = "na"
+description = "The main English CarPlay guide: requirements, compatibility reports and known problems."
+licence = "Not stated"
+
+[[project]]
+purpose = "Fault codes"
+repo = "josemalm32/cic-bmw-diagnostics"
+section = "vehicle"
+tested = "partial"
+description = "Reads the fault memory of every control unit, with BMW's own texts, and can clear it."
+note = "Clears fault codes. Needs CFW. Reading was tried in a parked E90 with 0.5.0, clearing was not. Doesn't work on Asian CICs yet."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "xDrive"
+repo = "josemalm32/cic-xdrive"
+section = "vehicle"
+tested = "no"
+description = "Shows transfer case data and can switch xDrive off for the current ignition cycle."
+note = "⚠️ Changes how the car drives. Switching has not been confirmed on any car, and owners report that it doesn't work. Needs CFW."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "Parking menu and camera"
+repo = "mr-perfekt/bmw-e60-parkmenu"
+section = "vehicle"
+tested = "car"
+description = "The parking menu of later BMWs on the E60 generation, with a window for a rear view camera."
+note = "Tested in one car. With BMW's own camera unit the picture goes black after about five seconds."
+
+[[project]]
+purpose = "Speed limits in the head-up display"
+repo = "mr-perfekt/bmw-e60-hud-sli"
+section = "vehicle"
+tested = "car"
+description = "Speed limit sign on the factory head-up display of the E60 generation, from BMW's own map data."
+note = "In use in the author's E63. Only for HmiMain build B1107-501-1121A. No sign while BMW's navigation guides."
+
+[[project]]
+purpose = "Volume bar"
+repo = "AmirKhamesy/cic-tools"
+section = "look"
+tested = "car"
+description = "Volume bar on top of the BMW menus and CarPlay."
+note = "Tested on an F30."
+licence = "Not stated"
+
+[[project]]
+purpose = "Videos from USB"
+repo = "Kaminski-Lab/bmw-cic-videos"
+section = "look"
+tested = "car"
+description = "Plays your own videos from a USB stick, with sound and iDrive control."
+note = "Tested on an X5 E70. Watch only while parked."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "Chimes and parking sounds"
+repo = "dxdragos1/nbt-evo-chimes-cic"
+section = "look"
+tested = "car"
+description = "Pick G-series, BMW i, MINI, Rolls-Royce or original chimes in the CIC's settings, and G-series parking sounds."
+note = "Version 2.0 writes to the boot image for the parking sounds. The car tests listed are for version 1."
+
+[[project]]
+purpose = "Song titles in the head-up display"
+repo = "mr-perfekt/bmw-e60-hud-info"
+section = "look"
+tested = "car"
+description = "Title and artist on the factory head-up display of the E60 generation."
+note = "In use in the author's E63. Only for HmiMain build B1107-501-1121A."
+
+[[project]]
+purpose = "BMW Online replacement"
+repo = "superwofy/CICPortal"
+section = "look"
+tested = "unknown"
+description = "A home-made replacement for BMW Online: news, weather and search over Bluetooth tethering."
+note = "Archived. You run your own server."
+
+[[project]]
+purpose = "Emulator"
+repo = "herrbimmer/IDEmu"
+section = "dev"
+tested = "na"
+description = "Runs the CIC and other iDrive generations on macOS and Windows. You bring your own firmware."
+licence = "PolyForm Noncommercial"
+
+[[project]]
+purpose = "Edit menu images and screens"
+repo = "Seremo/CIC-ResDB-Studio"
+section = "dev"
+tested = "na"
+description = "Opens, edits and repacks the CIC's resource databases: images and screens."
+note = "First release, tried on one dataset."
+licence = "Not stated"
+
+[[project]]
+purpose = "CAN bus reference"
+repo = "mihaigabriel620/BMW-E-Series-CIC-CAN-Bus-Database"
+section = "dev"
+tested = "na"
+description = "CAN messages, signals and timing of the E-series CIC, as documentation and a DBC file."
+
+[[project]]
+purpose = "Convert iDrive music backups"
+repo = "sivu22/BMC"
+section = "dev"
+tested = "na"
+description = "Converts music and video backups made by iDrive back to normal files."
+note = "Tested with CIC and NBT Evo ID4 files."
+licence = "MIT"
+
+[[project]]
+purpose = "E60 head-up display emulator"
+repo = "mr-perfekt/bmw-e60-hud-emulator"
+section = "dev"
+tested = "na"
+description = "Runs the original firmware of the E60 head-up display. You bring your own files."
+
+[[project]]
+purpose = "Design your own gauges"
+repo = "LE-R3D/CFW-CIC-Studio"
+section = "data"
+tested = "car"
+description = "Draw your own gauges, bars and charts on a computer, then see them in the car with live values."
+note = "Tested in one F11 535d. Uses CFW. Guides in French and English."
+licence = "Noncommercial"
+
+[[project]]
+purpose = "Gearbox data"
+repo = "robfenlon/cic-gearbox-monitor"
+section = "data"
+tested = "no"
+description = "Gear, oil temperature, converter slip and shaft speeds of the ZF 8HP automatic."
+note = "Has not been in a car yet. Made for diesels. Needs CFW."
+licence = "See repository"
+
+[[project]]
+purpose = "Gauges and faults on Asian CICs"
+repo = "LBayani/MDiag"
+section = "data"
+tested = "partial"
+description = "Live gauges and fault codes for Asian (ASN) units, which use a different diagnostic connection."
+note = "Gauges and fault reading ran in an E84 20d with version 0.4.0. Newer versions are bench-tested. Made for the N47 diesel. Can clear faults."
+licence = "Noncommercial"
+
+[[project]]
+purpose = "Bluetooth music without a Combox"
+repo = "Maseg535/eseries-cic-plugins-project"
+section = "look"
+tested = "car"
+description = "Bluetooth music with covers, calls, split screen widgets and map colours for E-series cars."
+note = "Beta, tested in one car. Needs a USB Bluetooth adapter. Partly in Russian."
+licence = "Not stated"
+source = false
+
+[[project]]
+purpose = "Boot picture"
+repo = "klappstuhlpy/cic-bootscreen"
+section = "look"
+tested = "partial"
+description = "Replaces the start picture with an NBT one or your own."
+note = "⚠️ Can brick the unit: it writes to the flash the CIC starts from. Tested on one F25, and going back to the original has not been tried in a car."
+licence = "See repository"
+
+[[project]]
+purpose = "Games"
+repo = "robfenlon/cic-games"
+section = "look"
+tested = "no"
+description = "Bricks, Snake, Blocks and Solitaire, played with the iDrive controller."
+note = "Has not been in a car yet. Needs CFW. Only for passengers or while parked."
+licence = "See repository"
+
+[[project]]
+purpose = "Make the USB stick"
+repo = "pyr097/bmw-cic-usb-suite"
+section = "start"
+tested = "unknown"
+description = "Windows app that downloads and checks the plugins and writes the stick, including uninstall sticks."
+note = "Erases the stick. Installs pyr097's own versions of CFW, CarPlay and Android Auto."
+licence = "See repository"

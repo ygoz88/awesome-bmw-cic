@@ -1,0 +1,53 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  push:
+    branches: [main]
+    paths: [projects.toml, ignored.toml, "scripts/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: daily-update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m unittest discover tests
+      - run: python scripts/update.py update
+      - name: Save the changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/stats.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update numbers"
+          git pull --rebase
+          git push
+      - name: Report new projects in one issue
+        run: |
+          python scripts/update.py discover > found.md
+          num=$(gh issue list --label discovery --state open --json number --jq '.[0].number // empty')
+          if [ ! -s found.md ]; then
+            [ -z "$num" ] || gh issue close "$num" --comment "Everything found so far is sorted."
+            exit 0
+          fi
+          { echo "The daily search found these. Add each one to \`projects.toml\`, or to \`ignored.toml\` with a reason."; echo; cat found.md; } > body.md
+          gh label create discovery --description "Found by the daily search" --force
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --body-file body.md
+          else
+            gh issue create --title "New CIC projects to look at" --label discovery --body-file body.md
+          fi
