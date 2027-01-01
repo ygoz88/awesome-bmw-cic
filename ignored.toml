@@ -74,3 +74,7 @@
 "pyr097/bmw-cic-mmi" = "Same purpose as wdijahah/bmw-cic-mmi"
 "pyr097/cic-live-monitor" = "Same purpose as josemalm32/cic-live-monitor"
 "TrojanFish/BMW-CIC-CarPlay" = "Same purpose as wdijahah/bmw-cic-mmi, in Chinese"
+"9gga/CIC-Hub" = "Another list of CIC projects, all 8 already known here"
+"aurimelisprojects/bmw-headunit-carplay" = "Unchanged, older copy of kdrcoding/bmw-headunit-carplay"
+"BimmerGhostOne/BimmerGhost-CIC-All-in-One-Installer" = "Same purpose as pyr097/bmw-cic-usb-suite, with older versions inside"
+"danislav0271/m-info-cic" = "Same purpose as josemalm32/cic-live-monitor, for the F30 335i, not tested in a car"
