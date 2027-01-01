@@ -132,6 +132,14 @@ description = "The parking menu of later BMWs on the E60 generation, with a wind
 note = "Tested in one car. With BMW's own camera unit the picture goes black after about five seconds."
 
 [[project]]
+purpose = "Rear view camera on the E91"
+repo = "alexs2695/bmw-cic-rvc"
+section = "vehicle"
+tested = "no"
+description = "Adds a rear view camera next to the factory parking sensors, with guide lines that follow the steering wheel."
+note = "⚠️ Experimental: only run in an emulator, not in a car yet, and removing it from a real CIC is untested too. Only for an E91 with HmiMain build B1009-500-1019C and parking sensors front and rear."
+
+[[project]]
 purpose = "Speed limits in the head-up display"
 repo = "mr-perfekt/bmw-e60-hud-sli"
 section = "vehicle"
