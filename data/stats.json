@@ -7,14 +7,14 @@
    "history": {
     "2026-12-29": 13,
     "2026-12-31": 15,
-    "2027-01-01": 16
+    "2027-01-01": 17
    },
    "licence": "",
    "prerelease": false,
    "pushed": "2026-12-26",
    "release": "v0.6.0",
    "released": "2026-12-24",
-   "stars": 16
+   "stars": 17
   },
   "BimmerDeck/BimmerDeck-CIC-HIGH": {
    "archived": false,
@@ -22,14 +22,14 @@
    "history": {
     "2026-12-29": 14,
     "2026-12-31": 41,
-    "2027-01-01": 51
+    "2027-01-01": 55
    },
    "licence": "",
    "prerelease": false,
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "release": "",
    "released": "",
-   "stars": 51
+   "stars": 55
   },
   "Kaminski-Lab/bmw-cic-videos": {
    "archived": false,
@@ -51,28 +51,28 @@
    "full_name": "LBayani/MDiag",
    "history": {
     "2026-12-31": 0,
-    "2027-01-01": 1
+    "2027-01-01": 2
    },
    "licence": "NOASSERTION",
    "prerelease": false,
    "pushed": "2026-12-30",
    "release": "",
    "released": "",
-   "stars": 1
+   "stars": 2
   },
   "LE-R3D/CFW-CIC-Studio": {
    "archived": false,
    "full_name": "LE-R3D/CFW-CIC-Studio",
    "history": {
     "2026-12-31": 3,
-    "2027-01-01": 3
+    "2027-01-01": 4
    },
    "licence": "NOASSERTION",
    "prerelease": false,
    "pushed": "2027-01-01",
    "release": "v0.9.22",
    "released": "2026-12-31",
-   "stars": 3
+   "stars": 4
   },
   "Maseg535/eseries-cic-plugins-project": {
    "archived": false,
@@ -81,9 +81,9 @@
     "2026-12-31": 2,
     "2027-01-01": 2
    },
-   "licence": "",
+   "licence": "NOASSERTION",
    "prerelease": true,
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "release": "v0.9.10-beta",
    "released": "2026-12-31",
    "stars": 2
@@ -98,9 +98,9 @@
    },
    "licence": "NOASSERTION",
    "prerelease": false,
-   "pushed": "2026-12-31",
-   "release": "v0.3.0",
-   "released": "2026-12-31",
+   "pushed": "2027-01-01",
+   "release": "v0.3.1",
+   "released": "2027-01-01",
    "stars": 9
   },
   "Pedro98XX/bmw-cic-hud-carplay": {
@@ -109,14 +109,14 @@
    "history": {
     "2026-12-29": 59,
     "2026-12-31": 68,
-    "2027-01-01": 72
+    "2027-01-01": 74
    },
    "licence": "GPL-3.0",
-   "prerelease": false,
-   "pushed": "2026-12-25",
-   "release": "V1.5.1",
-   "released": "2026-12-25",
-   "stars": 72
+   "prerelease": true,
+   "pushed": "2027-01-01",
+   "release": "V1.6",
+   "released": "2027-01-01",
+   "stars": 74
   },
   "Seremo/CIC-ResDB-Studio": {
    "archived": false,
@@ -154,14 +154,14 @@
    "history": {
     "2026-12-29": 190,
     "2026-12-31": 200,
-    "2027-01-01": 204
+    "2027-01-01": 203
    },
    "licence": "",
    "prerelease": false,
    "pushed": "2026-12-18",
    "release": "",
    "released": "",
-   "stars": 204
+   "stars": 203
   },
   "dxdragos1/nbt-evo-chimes-cic": {
    "archived": false,
@@ -184,14 +184,14 @@
    "history": {
     "2026-12-29": 278,
     "2026-12-31": 291,
-    "2027-01-01": 294
+    "2027-01-01": 299
    },
    "licence": "NOASSERTION",
    "prerelease": false,
    "pushed": "2027-01-01",
    "release": "v0.3.0",
    "released": "2027-01-01",
-   "stars": 294
+   "stars": 299
   },
   "josemalm32/bmw-cic-androidauto": {
    "archived": false,
@@ -199,14 +199,14 @@
    "history": {
     "2026-12-29": 509,
     "2026-12-31": 551,
-    "2027-01-01": 560
+    "2027-01-01": 566
    },
    "licence": "NOASSERTION",
    "prerelease": true,
    "pushed": "2026-12-29",
    "release": "1.1.4-rc2",
    "released": "2026-12-26",
-   "stars": 560
+   "stars": 566
   },
   "josemalm32/cic-bmw-diagnostics": {
    "archived": false,
@@ -229,14 +229,14 @@
    "history": {
     "2026-12-29": 99,
     "2026-12-31": 118,
-    "2027-01-01": 122
+    "2027-01-01": 124
    },
    "licence": "NOASSERTION",
    "prerelease": true,
    "pushed": "2026-12-30",
    "release": "v0.9.7",
    "released": "2026-12-30",
-   "stars": 122
+   "stars": 124
   },
   "josemalm32/cic-plugin-framework": {
    "archived": false,
@@ -244,14 +244,14 @@
    "history": {
     "2026-12-29": 118,
     "2026-12-31": 133,
-    "2027-01-01": 137
+    "2027-01-01": 141
    },
    "licence": "NOASSERTION",
    "prerelease": true,
    "pushed": "2026-12-31",
    "release": "v0.12.7",
    "released": "2026-12-31",
-   "stars": 137
+   "stars": 141
   },
   "josemalm32/cic-xdrive": {
    "archived": false,
@@ -259,28 +259,28 @@
    "history": {
     "2026-12-29": 45,
     "2026-12-31": 54,
-    "2027-01-01": 59
+    "2027-01-01": 60
    },
    "licence": "NOASSERTION",
    "prerelease": true,
    "pushed": "2026-12-31",
    "release": "v0.8.7",
    "released": "2026-12-31",
-   "stars": 59
+   "stars": 60
   },
   "klappstuhlpy/cic-bootscreen": {
    "archived": false,
    "full_name": "klappstuhlpy/cic-bootscreen",
    "history": {
     "2026-12-31": 0,
-    "2027-01-01": 6
+    "2027-01-01": 8
    },
    "licence": "NOASSERTION",
    "prerelease": false,
    "pushed": "2026-12-30",
    "release": "v0.1.0",
    "released": "2026-12-30",
-   "stars": 6
+   "stars": 8
   },
   "mihaigabriel620/BMW-E-Series-CIC-CAN-Bus-Database": {
    "archived": false,
@@ -288,14 +288,14 @@
    "history": {
     "2026-12-29": 9,
     "2026-12-31": 9,
-    "2027-01-01": 10
+    "2027-01-01": 11
    },
    "licence": "MIT",
    "prerelease": false,
    "pushed": "2026-11-28",
    "release": "",
    "released": "",
-   "stars": 10
+   "stars": 11
   },
   "mr-perfekt/bmw-cic-tpms": {
    "archived": false,
@@ -391,14 +391,14 @@
    "full_name": "robfenlon/cic-games",
    "history": {
     "2026-12-31": 0,
-    "2027-01-01": 0
+    "2027-01-01": 1
    },
    "licence": "NOASSERTION",
    "prerelease": false,
    "pushed": "2026-12-31",
    "release": "0.2.0",
    "released": "2026-12-31",
-   "stars": 0
+   "stars": 1
   },
   "robfenlon/cic-gearbox-monitor": {
    "archived": false,
@@ -465,14 +465,14 @@
    "history": {
     "2026-12-29": 98,
     "2026-12-31": 110,
-    "2027-01-01": 112
+    "2027-01-01": 113
    },
    "licence": "NOASSERTION",
    "prerelease": false,
    "pushed": "2026-12-30",
    "release": "v1.1.11",
    "released": "2026-12-28",
-   "stars": 112
+   "stars": 113
   },
   "wdijahah/bmw-cic-mmi": {
    "archived": false,
@@ -480,14 +480,14 @@
    "history": {
     "2026-12-29": 703,
     "2026-12-31": 767,
-    "2027-01-01": 783
+    "2027-01-01": 788
    },
    "licence": "",
    "prerelease": false,
    "pushed": "2026-12-30",
    "release": "2026.12.19",
    "released": "2026-12-30",
-   "stars": 783
+   "stars": 788
   }
  }
 }
