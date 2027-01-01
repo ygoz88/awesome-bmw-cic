@@ -32,7 +32,7 @@ repo = "mr-perfekt/bmw-cic-tpms"
 section = "data"
 tested = "car"
 description = "Real tyre pressures and temperatures on E-series cars that have pressure sensors (RDC)."
-note = "Ran in an E63 and an E84. Only for the two HmiMain builds it names."
+note = "Ran in an E63, E70, E84 and E89. Only for the two HmiMain builds it names."
 
 [[project]]
 purpose = "Live engine data"
@@ -49,7 +49,7 @@ repo = "wangshihao0726-lang/bmw-cic-sport-data"
 section = "data"
 tested = "car"
 description = "Coolant, oil, RPM, voltage and fuel, full page or in the split screen. The standard release is read-only."
-note = "The README lists tested cars and builds."
+note = "The README lists tested cars and builds. The author has stepped back from regular maintenance."
 licence = "MITNC-NC-1.0 (noncommercial)"
 
 [[project]]
@@ -148,6 +148,15 @@ description = "Speed limit sign on the factory head-up display of the E60 genera
 note = "In use in the author's E63. Only for HmiMain build B1107-501-1121A. No sign while BMW's navigation guides."
 
 [[project]]
+purpose = "NBT look for the menus"
+repo = "danislav0271/cic-nbt-reskin"
+section = "look"
+tested = "car"
+description = "Gives the CIC's menus, split screen and sport displays the look and movements of the newer NBT."
+note = "Tested in one F30 with HmiMain build B1107-501-1123S; three other 1123 builds only in an emulator. You can switch back to the original look in the settings."
+licence = "MIT (code only)"
+
+[[project]]
 purpose = "Volume bar"
 repo = "AmirKhamesy/cic-tools"
 section = "look"
@@ -242,9 +251,9 @@ licence = "Noncommercial"
 purpose = "Gearbox data"
 repo = "robfenlon/cic-gearbox-monitor"
 section = "data"
-tested = "no"
+tested = "partial"
 description = "Gear, oil temperature, converter slip and shaft speeds of the ZF 8HP automatic."
-note = "Has not been in a car yet. Made for diesels. Needs CFW."
+note = "0.2.1 ran in a 2010 F10 diesel, 0.3.0 has only been tested on a computer. Made for diesels. Needs CFW."
 licence = "See repository"
 
 [[project]]
@@ -263,7 +272,7 @@ section = "look"
 tested = "car"
 description = "Bluetooth music with covers, calls, split screen widgets and map colours for E-series cars."
 note = "Beta, tested in one car. Needs a USB Bluetooth adapter. Partly in Russian."
-licence = "Not stated"
+licence = "Free, noncommercial"
 source = false
 
 [[project]]
@@ -279,16 +288,16 @@ licence = "See repository"
 purpose = "Games"
 repo = "robfenlon/cic-games"
 section = "look"
-tested = "no"
-description = "Bricks, Snake, Blocks and Solitaire, played with the iDrive controller."
-note = "Has not been in a car yet. Needs CFW. Only for passengers or while parked."
+tested = "car"
+description = "Bricks, Snake, Blocks, Solitaire and the card game Caratro, played with the iDrive controller."
+note = "Version 0.1.1 ran in an F10; Caratro came later. Needs CFW. Only for passengers or while parked."
 licence = "See repository"
 
 [[project]]
 purpose = "Make the USB stick"
 repo = "pyr097/bmw-cic-usb-suite"
 section = "start"
-tested = "unknown"
+tested = "car"
 description = "Windows app that downloads and checks the plugins and writes the stick, including uninstall sticks."
-note = "Erases the stick. Installs pyr097's own versions of CFW, CarPlay and Android Auto."
+note = "Tested with an E92 330d. Erases the stick. Installs pyr097's own versions of CFW, CarPlay and Android Auto."
 licence = "See repository"

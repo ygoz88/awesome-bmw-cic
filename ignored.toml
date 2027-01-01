@@ -78,3 +78,4 @@
 "aurimelisprojects/bmw-headunit-carplay" = "Unchanged, older copy of kdrcoding/bmw-headunit-carplay"
 "BimmerGhostOne/BimmerGhost-CIC-All-in-One-Installer" = "Same purpose as pyr097/bmw-cic-usb-suite, with older versions inside"
 "danislav0271/m-info-cic" = "Same purpose as josemalm32/cic-live-monitor, for the F30 335i, not tested in a car"
+"henryyang141-crypto/bmw-cic-bench" = "Arduino test bench, external hardware and not CIC software"

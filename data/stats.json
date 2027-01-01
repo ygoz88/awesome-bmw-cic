@@ -22,14 +22,14 @@
    "history": {
     "2026-12-29": 14,
     "2026-12-31": 41,
-    "2027-01-01": 62
+    "2027-01-01": 63
    },
    "licence": "",
    "prerelease": false,
    "pushed": "2027-01-01",
    "release": "",
    "released": "",
-   "stars": 62
+   "stars": 63
   },
   "Kaminski-Lab/bmw-cic-videos": {
    "archived": false,
@@ -139,14 +139,14 @@
    "history": {
     "2026-12-29": 53,
     "2026-12-31": 76,
-    "2027-01-01": 82
+    "2027-01-01": 83
    },
    "licence": "NOASSERTION",
    "prerelease": false,
    "pushed": "2026-12-28",
    "release": "V2.0.2",
    "released": "2026-12-27",
-   "stars": 82
+   "stars": 83
   },
   "alexs2695/bmw-cic-rvc": {
    "archived": false,
@@ -160,6 +160,19 @@
    "release": "v0.6.0",
    "released": "2026-12-31",
    "stars": 2
+  },
+  "danislav0271/cic-nbt-reskin": {
+   "archived": false,
+   "full_name": "danislav0271/cic-nbt-reskin",
+   "history": {
+    "2027-01-01": 18
+   },
+   "licence": "MIT",
+   "prerelease": false,
+   "pushed": "2027-01-01",
+   "release": "v0.11.23",
+   "released": "2027-01-01",
+   "stars": 18
   },
   "dommett/bmw-cic-carplay": {
    "archived": false,
@@ -227,14 +240,14 @@
    "history": {
     "2026-12-29": 51,
     "2026-12-31": 64,
-    "2027-01-01": 68
+    "2027-01-01": 69
    },
    "licence": "NOASSERTION",
    "prerelease": true,
    "pushed": "2026-12-29",
    "release": "v0.5.2",
    "released": "2026-12-29",
-   "stars": 68
+   "stars": 69
   },
   "josemalm32/cic-live-monitor": {
    "archived": false,
